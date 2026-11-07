@@ -1,0 +1,71 @@
+TES-NET-REPAIR-N120-32 修复与完整 U1B 验收
+
+所有提交包评测均经 testbench POST /api/jobs，workspace 普通文件，固定 CPU 2，估计器单线程。
+旧 U 的准确度下限为原 TES-NET-ALL 减 0.02，即 99.39266654920823。
+候选按各自完整旧 U1B 单轮条件综合分筛选；胜出者再累计五次完整旧 U1B，五次输出 SHA-256 一致。
+候选筛选不是统计显著性检验；下表单轮分与胜出者五轮均分分别列出。
+
+候选 | 旧 U1B 准确度 | 完整 CPU 秒 | 条件综合分
+TES-NET-REPAIR-N120 | 99.414885421973 | 41.689480 | 99.184496004245
+TES-NET-REPAIR-WIDE | 99.419331703012 | 44.032929 | 99.168524287409
+TES-NET-REPAIR-N120B | 99.414885421973 | 41.295677 | 99.187777695912
+TES-NET-REPAIR-FAST | 99.412666549208 | 39.766873 | 99.198742631033
+TES-NET-REPAIR-N120-32 | 99.414885421973 | 38.775200 | 99.208781670912
+
+交付：TES-NET-REPAIR-N120-32；有效近区策略：120 shapes。
+旧 U1B 准确度 99.414885421973，较原包变化 +0.002218872765；满足下降不超过 0.02。
+五轮 CPU 秒：38.775200, 38.835081, 39.492651, 38.463541, 38.378597；平均 38.789014；条件综合分 99.208666554245。
+条件综合分较原包历史单轮 99.213507522700 变化 -0.004840968455，也未下降超过 0.02；不同轮次的时间差不是配对因果估计。
+新 U1B 完整进程 CPU 39.534029 秒，query 36.329239 秒，init 3.194308 秒，墙钟 456.635 秒。
+新 U1B 是否低于早先 36 秒目标：False。本次按最新指定的旧 U 综合分选包。
+新 U 无答案：未生成标签、未计算准确度。完整十亿行 From/To 与请求顺序及 delay 整数格式均已核验。
+公开集准确度 99.348872259186；机制集 M100M 98.803268995298。
+
+已修复：
+1. 在两端归一化前识别原始同端点和直接 Net。向量路径逐行覆盖 exact 结果；FastExact 使用同一端点判定。
+2. 特殊行不再让整批回退；不足八行的尾部安全补齐并恢复原数量、原顺序和校验和。
+3. 单个逗号后空格/制表符可走快速解析；多空白等格式仍正确走通用解析，保留原查询文本。
+4. 近区策略由显式构建参数控制；实际校正使用投影后坐标和分组索引，并扣除两端 Net 费用。
+5. 读写缓冲各 32 MiB；testbench 加入 wait4 全进程 CPU/峰值 RSS、资源超限判定和无标逐行字段校验。
+6. 根 src 同步交付源码，原有不同文件已备份；默认构建和打包读取 current-best 的冻结版本并校验 SHA。
+
+直接 Net/同端点：9,419,760 条全部正确；混合 Arc/Net/同端点/格式：8,465 条全部正确。
+参考求解器逐条验证上述直接 Net/同端点数据。布局单测覆盖 134,274,368 行；解析单测 247 组、655175 行。
+20M 格式诊断 query CPU：普通 0.757747424，空格 0.790165032，每批一条同端点 0.730716713 秒。
+单次诊断空格相对开销 4.28%；同端点 -3.57%。不是十亿行外推或重复均值。
+CRLF 单次 20M query CPU 0.922268933 秒，相对本轮 LF 对照 +21.71%；字段与行序正确，但部分解析仍走通用路径，格式吞吐差异没有完全消除。
+近区密集 20M query CPU 1.321012832 秒，历史原包为 0.605856110 秒；恢复近区校正带来额外计算，此分布没有变快。横向 20M 为 0.743716271 秒，历史原包为 0.710038190 秒。以上均为单次诊断，非平台成绩。
+胜出包所有本轮验收峰值最大 1,905,557,504 字节；ZIP 100,066,700 字节。
+隔离目录用冻结源码/profile/参数重建，ELF SHA-256 与交付包一致。
+
+证据边界：旧 U 包含历史训练/选模数据，不是独立盲测。现有新 U 拒绝非法端点映射，但没有可达性筛选，只作原始端口压力计时。
+新 U 的角色抽样不能覆盖部分仅有零长度自达路径的角色；全部 496 端口同端点已另作回归，不用随机集替代该覆盖。
+PGO 沿用原包在新 U 前 100M 行收集的无标 profile；未读取答案，也未在本次重训，但新 U 不是独立的性能留出集。
+近区/横向等构造用例证明的范围有限；隐藏查询分布、平台硬件仍可能影响精度与耗时。
+条件综合分沿用仓库公式 0.8*A+20-mean(CPU)/120；本地五轮一致性已验证，仍不是正式平台五轮成绩。
+官方 Q&A 原件、时间公式原截图未在仓库找到，按已有规则核对。历史生成器 ZIP 保留原位，不会被本次提交包替换。
+所有本轮预测结果已删除；请求、金标、计时、评分和历史回执保留。
+
+旧 U 输出 SHA-256：ee6535b8bef9d4d2948c676e62bfa95644f3506b57ce5bc4db6d0307ccf7931b
+新 U 输出 SHA-256：6f39ed00ff6cf01f37fc2f18bcd79b483a01fd1e277c380d11a2d1ce406fae07
+回执：
+b21f0e7a5adb40efa7b5853aaadce056 U1B TES-NET-REPAIR-N120 selection
+8773a787fd9e45908563b903889ccb75 U1B TES-NET-REPAIR-WIDE selection
+3c97eef495604bcca6ceafb07f0e3107 U1B TES-NET-REPAIR-N120B selection
+6fe675521f7a4e3fb3f6a82510637d8c U1B TES-NET-REPAIR-FAST selection
+07e224920f5844149d9a859a1c4c57d3 U1B TES-NET-REPAIR-N120-32 selection
+24aefe410fcf447d903efc15d51e7da7 U1B-FRESH-20261106 TES-NET-REPAIR-N120-32 release-validation
+0800f4738a534b6d88ccbcc345c782d3 U1B TES-NET-REPAIR-N120-32 consistency
+5f2cdef2c1d5413892f5343c064c9fe6 U1B TES-NET-REPAIR-N120-32 consistency
+fad1585517c349cb8941c371edd753ac U1B TES-NET-REPAIR-N120-32 consistency
+5e9d0ebdbfd94ed98a54bf9096f7f618 U1B TES-NET-REPAIR-N120-32 consistency
+fe2426e68f9640ff9c6d2e7ad8f9a004 NET-REPAIR-ALL-DIRECT-20261106 TES-NET-REPAIR-N120-32 release-validation
+35be4bc7eea1490fb198af39b3ca9a1b NET-REPAIR-MIXED-20261106 TES-NET-REPAIR-N120-32 release-validation
+36d1df5f8cc4442eb04159ae038f79e4 AUDIT-20261106-FRESH20M TES-NET-REPAIR-N120-32 release-validation
+e75e405172ac45f8b23f24111cb9c966 AUDIT-20261106-SPACE20M TES-NET-REPAIR-N120-32 release-validation
+c716a14c69c343a6870e8ebaaafbcfd2 AUDIT-20261106-IDENTITY20M TES-NET-REPAIR-N120-32 release-validation
+508b87dcc68e497c96fe3da47e90228d AUDIT-20261106-CRLF20M TES-NET-REPAIR-N120-32 release-validation
+0417e1a915a74142981b89f4079bcc0c Public TES-NET-REPAIR-N120-32 release-validation
+36c157d1e53b493db7b3e75f8e8dcf5c M100M TES-NET-REPAIR-N120-32 release-validation
+f796ca67bece4dcdb42c833017433d6d AUDIT-20261106-NEAR20M TES-NET-REPAIR-N120-32 release-stress
+a0aded4c186e4e8c964b611b0c058def AUDIT-20261106-HORIZONTAL20M TES-NET-REPAIR-N120-32 release-stress

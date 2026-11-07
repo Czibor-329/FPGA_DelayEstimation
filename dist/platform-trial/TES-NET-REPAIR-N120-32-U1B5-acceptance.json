@@ -1,0 +1,154 @@
+{
+  "variant": "TES-NET-REPAIR-N120-32",
+  "default_build": {
+    "binary": "/mnt/d/project/RD_EDA_minimal/build/bin/TES-NET-REPAIR-N120-32-estimate",
+    "binary_sha256": "6201144cfa69f3e1c01d65f68cc9299362e94f4c4dd3630cf353a6b00e17bbea",
+    "release": "TES-NET-REPAIR-N120-32",
+    "source_directory": "build/net-repair-20261106/TES-NET-REPAIR-N120-32",
+    "scope": "Verified rebuild of the indexed current submission; run package tests through testbench"
+  },
+  "default_package_sha256": "16766ee259a649674542b9ca1c209abd7c0f41210e4070fce3618074f665abc6",
+  "testbench_unit_tests": {
+    "passed": true,
+    "tests": 18,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e56a398661c6670c35748fd1a8fc584fe11c80650b003f5a06c8121781e09f8b"
+  },
+  "prediction_cleanup": {
+    "run_count": 41,
+    "all_deleted": true,
+    "run_ids": [
+      "3a651b37d8d0419494f5b9acc6cc2d7b",
+      "4d540c166b4a42bd8fe4bea23a31cacb",
+      "263350463ff94eb39c8aa2721341338d",
+      "8aab02bc81184973a42b9d83da3ced2e",
+      "35104c9cf87c4d13a15d570ce0fca425",
+      "9f6c9e5b9fbc40168f66d5e075ac5082",
+      "a1bbac761482413388c77582d7d3453c",
+      "9c5557e7dcd64aedaf142d87aab3e51e",
+      "64f1d9a79b3e457a885da46a3dd20ab1",
+      "959500a2010c43f48d8f7d635836dcaf",
+      "281c394e61444d57a43c078447df7926",
+      "998eaeade6b840319651461d1a044d6c",
+      "51ff2e20d67645b390e99233f111bcf5",
+      "f835c63645f14bcaab725c4d66bb5e14",
+      "183d6c54ee274357bf1f6a2a3eda9383",
+      "557b3ebe9aea403ea2d8a36160b3672b",
+      "d6ea7e200f71447489200ffd98d9bd3c",
+      "1f1ceaa5986548b39a84c01e0687ae39",
+      "d9cece6b3dcb46ae9601b01a7fffd658",
+      "424113513baf4c32a7c35b4164a2b20e",
+      "23c2f3dd51834dfc90fe695dfa16f704",
+      "b21f0e7a5adb40efa7b5853aaadce056",
+      "8773a787fd9e45908563b903889ccb75",
+      "3c97eef495604bcca6ceafb07f0e3107",
+      "6fe675521f7a4e3fb3f6a82510637d8c",
+      "07e224920f5844149d9a859a1c4c57d3",
+      "24aefe410fcf447d903efc15d51e7da7",
+      "0800f4738a534b6d88ccbcc345c782d3",
+      "5f2cdef2c1d5413892f5343c064c9fe6",
+      "fad1585517c349cb8941c371edd753ac",
+      "5e9d0ebdbfd94ed98a54bf9096f7f618",
+      "fe2426e68f9640ff9c6d2e7ad8f9a004",
+      "35be4bc7eea1490fb198af39b3ca9a1b",
+      "36d1df5f8cc4442eb04159ae038f79e4",
+      "e75e405172ac45f8b23f24111cb9c966",
+      "c716a14c69c343a6870e8ebaaafbcfd2",
+      "508b87dcc68e497c96fe3da47e90228d",
+      "0417e1a915a74142981b89f4079bcc0c",
+      "36c157d1e53b493db7b3e75f8e8dcf5c",
+      "f796ca67bece4dcdb42c833017433d6d",
+      "a0aded4c186e4e8c964b611b0c058def"
+    ]
+  },
+  "reference_build": [
+    {
+      "kind": "uniform",
+      "command": [
+        "C:\\Users\\khand\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.MSVCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\g++.exe",
+        "-std=c++17",
+        "-O3",
+        "-static",
+        "-municode",
+        "-DTORUS_X=60",
+        "-DTORUS_Y=60",
+        "D:\\project\\RD_EDA_minimal\\generators\\uniform\\generator.cpp",
+        "-o",
+        "D:\\project\\RD_EDA_minimal\\build\\generators\\uniform\\generate_data.exe",
+        "-lbcrypt",
+        "-lpsapi"
+      ],
+      "binary_sha256": "22c768706dcf37c6b4e27aa1ec6b4fedf8896cfb48bb76722f9947dfdcff8a7c",
+      "dependencies": {
+        "generators/uniform/generator.cpp": "1e145c1024483d47ba257008f0e7e0474279aa77cbcd13cb122bcf204bcc4da3",
+        "generators/uniform/uniform_sampling.hpp": "a48b92dbdbb6afea75616a2f3a26f4721d5cfc1109f1fdc214c79e2fcae8a738",
+        "src/architecture/core_data.hpp": "299b1ac90dcd32e5c9fe1f7aaf62c964fdb347890529c573b590df65cee919ab",
+        "src/architecture/topology.hpp": "08396c91fa11881921ef90d7c57158c233e65c442e5ec3eacb196b9e7050bd08",
+        "src/architecture/arch_data.hpp": "65c8be05169d2270317293d60c7da4f556b4e63bf803ef56237363f4559abd58",
+        "generators/uniform/exact_set.hpp": "c793d2c2fbe559e47baa0d559b43c9800e86cd40c552c4a74664b169b86137f8",
+        "generators/shared/fast_search.hpp": "7f2c888b2e9aacc44a7d0fa8f082577d79ff0e5e70c2dbe4568b88ccdbbce3e5",
+        "generators/shared/fast_oracle.hpp": "18d7c4a34c41c5e3e5325b616e1c13bc08b66775915d24b438e6ae91fd42bcdd"
+      }
+    },
+    {
+      "kind": "coordinate",
+      "command": [
+        "C:\\Users\\khand\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.MSVCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\g++.exe",
+        "-std=c++17",
+        "-O3",
+        "-static",
+        "-municode",
+        "-DTORUS_X=60",
+        "-DTORUS_Y=60",
+        "D:\\project\\RD_EDA_minimal\\generators\\coordinate\\generator.cpp",
+        "-o",
+        "D:\\project\\RD_EDA_minimal\\build\\generators\\coordinate\\generate_data.exe",
+        "-lbcrypt",
+        "-lpsapi"
+      ],
+      "binary_sha256": "f87072579805d6d5d2b0c959f0a836389e67db8ce8317e2a9b8e50b8e8f332cb",
+      "dependencies": {
+        "generators/coordinate/generator.cpp": "a690f11d0a33576967bcf6d571319647759db5d6c41d6b2011c302d57a1f2f2e",
+        "generators/coordinate/common.hpp": "38c7f3d77aa7c5051997f588d18432f143669bce1420e2ac0c0bf2c74876e6d5",
+        "generators/shared/sampling.hpp": "1d47353701605015889193e0cd5f7b870595bc59f2cd943585844c506266919d",
+        "src/architecture/core_data.hpp": "299b1ac90dcd32e5c9fe1f7aaf62c964fdb347890529c573b590df65cee919ab",
+        "src/architecture/topology.hpp": "08396c91fa11881921ef90d7c57158c233e65c442e5ec3eacb196b9e7050bd08",
+        "src/architecture/arch_data.hpp": "65c8be05169d2270317293d60c7da4f556b4e63bf803ef56237363f4559abd58",
+        "generators/shared/fast_search.hpp": "7f2c888b2e9aacc44a7d0fa8f082577d79ff0e5e70c2dbe4568b88ccdbbce3e5",
+        "generators/shared/fast_oracle.hpp": "18d7c4a34c41c5e3e5325b616e1c13bc08b66775915d24b438e6ae91fd42bcdd",
+        "generators/coordinate/sampling_plan.hpp": "a106af85d5a48587f1fb4d313dd115155d311a00a62b538e36a10dbe6730a014",
+        "generators/coordinate/field_solver.hpp": "227a91a1982117a0a07aa98d159377c869d2dae0ce7801dbab355e6e3616db66"
+      }
+    },
+    {
+      "kind": "mechanism",
+      "command": [
+        "C:\\Users\\khand\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.MSVCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\g++.exe",
+        "-std=c++17",
+        "-O3",
+        "-static",
+        "-municode",
+        "-DTORUS_X=60",
+        "-DTORUS_Y=60",
+        "D:\\project\\RD_EDA_minimal\\generators\\mechanism\\generator.cpp",
+        "-o",
+        "D:\\project\\RD_EDA_minimal\\build\\generators\\mechanism\\generate_data.exe",
+        "-lbcrypt",
+        "-lpsapi"
+      ],
+      "binary_sha256": "6494fd830c5870e399ac46528f200e14b6e663abc487925f37c951556bf4961c",
+      "dependencies": {
+        "generators/mechanism/generator.cpp": "4014b837c96678314d9beec04864f38bc5e004b8b34cbf1f52daada28dbdd11d",
+        "generators/mechanism/common.hpp": "ae74695d41537613e696438074a0e884cc3690ee983967b455d51645fcb7a411",
+        "generators/shared/sampling.hpp": "1d47353701605015889193e0cd5f7b870595bc59f2cd943585844c506266919d",
+        "src/architecture/core_data.hpp": "299b1ac90dcd32e5c9fe1f7aaf62c964fdb347890529c573b590df65cee919ab",
+        "src/architecture/topology.hpp": "08396c91fa11881921ef90d7c57158c233e65c442e5ec3eacb196b9e7050bd08",
+        "src/architecture/arch_data.hpp": "65c8be05169d2270317293d60c7da4f556b4e63bf803ef56237363f4559abd58",
+        "generators/shared/fast_search.hpp": "7f2c888b2e9aacc44a7d0fa8f082577d79ff0e5e70c2dbe4568b88ccdbbce3e5",
+        "generators/shared/fast_oracle.hpp": "18d7c4a34c41c5e3e5325b616e1c13bc08b66775915d24b438e6ae91fd42bcdd",
+        "generators/mechanism/sampling_plan.hpp": "0f0d90cc6810e38e0cbc5dba0dd8b2f207a0eca5d65f2f7a11da3ca76ebe8d9f",
+        "generators/mechanism/field_solver.hpp": "227a91a1982117a0a07aa98d159377c869d2dae0ce7801dbab355e6e3616db66"
+      }
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "schema": "current-best-submission-v6",
+  "status": "repaired_old_U1B_five_runs_and_fresh_U1B_validated",
+  "code": "TES-NET-REPAIR-N120-32",
+  "recorded_at": "2026-11-06T21:59:28.374604+08:00",
+  "selection_basis": "highest conditional composite on complete old U1B",
+  "package": {
+    "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-REPAIR-N120-32-U1B.zip",
+    "bytes": 100066700,
+    "sha256": "16766ee259a649674542b9ca1c209abd7c0f41210e4070fce3618074f665abc6"
+  },
+  "source": {
+    "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-REPAIR-N120-32-U1B-source.tar.xz",
+    "bytes": 1546468,
+    "sha256": "610aaf9907ec4dedeb7ce4e17ec19c716321eb6297b149defd717d6f00bac97f"
+  },
+  "report": {
+    "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-REPAIR-N120-32-U1B-report.txt",
+    "bytes": 6507,
+    "sha256": "be864aed9ff0eb423714b4ed373e2ef2de8424ad2b8c3c157a47cfa6bbba652c"
+  },
+  "accuracy": 99.41488542197297,
+  "accuracy_change": 0.002218872764743196,
+  "accuracy_floor": 99.39266654920823,
+  "average_cpu_seconds": 38.789014,
+  "average_query_cpu_seconds": 35.820222567,
+  "conditional_total": 99.20866655424506,
+  "project_formula_total": 99.20866655424506,
+  "formula": "0.8*A + 20 - mean(CPU)/120",
+  "composite_change_from_previous": -0.004840968454871586,
+  "verified_repetitions": 5,
+  "local_five_runs_verified": true,
+  "formal_platform_five_runs_verified": false,
+  "local_consistency_score": 100,
+  "run_ids": [
+    "07e224920f5844149d9a859a1c4c57d3",
+    "24aefe410fcf447d903efc15d51e7da7",
+    "0800f4738a534b6d88ccbcc345c782d3",
+    "5f2cdef2c1d5413892f5343c064c9fe6",
+    "fad1585517c349cb8941c371edd753ac",
+    "5e9d0ebdbfd94ed98a54bf9096f7f618",
+    "fe2426e68f9640ff9c6d2e7ad8f9a004",
+    "35be4bc7eea1490fb198af39b3ca9a1b",
+    "36d1df5f8cc4442eb04159ae038f79e4",
+    "e75e405172ac45f8b23f24111cb9c966",
+    "c716a14c69c343a6870e8ebaaafbcfd2",
+    "508b87dcc68e497c96fe3da47e90228d",
+    "0417e1a915a74142981b89f4079bcc0c",
+    "36c157d1e53b493db7b3e75f8e8dcf5c",
+    "f796ca67bece4dcdb42c833017433d6d",
+    "a0aded4c186e4e8c964b611b0c058def"
+  ],
+  "candidate_old_run_ids": [
+    "b21f0e7a5adb40efa7b5853aaadce056",
+    "8773a787fd9e45908563b903889ccb75",
+    "3c97eef495604bcca6ceafb07f0e3107",
+    "6fe675521f7a4e3fb3f6a82510637d8c",
+    "07e224920f5844149d9a859a1c4c57d3"
+  ],
+  "output_sha256": "ee6535b8bef9d4d2948c676e62bfa95644f3506b57ce5bc4db6d0307ccf7931b",
+  "peak_rss_bytes": 1905557504,
+  "sampled_max_threads": 1,
+  "predictions_deleted": true,
+  "fresh_performance": {
+    "cpu": 39.534029000000004,
+    "query": 36.329239126,
+    "init": 3.194308432,
+    "wall": 456.6354023669992,
+    "output_sha256": "6f39ed00ff6cf01f37fc2f18bcd79b483a01fd1e277c380d11a2d1ce406fae07",
+    "accuracy_evaluated": false,
+    "all_query_fields_match": true,
+    "under_36_seconds": false
+  },
+  "rebuild": {
+    "source_directory": "build/net-repair-20261106/TES-NET-REPAIR-N120-32",
+    "binary_sha256": "6201144cfa69f3e1c01d65f68cc9299362e94f4c4dd3630cf353a6b00e17bbea",
+    "independent_check": {
+      "variant": "TES-NET-REPAIR-N120-32",
+      "source_directory": "build/net-repair-20261106/independent-rebuild/TES-NET-REPAIR-N120-32",
+      "binary_sha256": "6201144cfa69f3e1c01d65f68cc9299362e94f4c4dd3630cf353a6b00e17bbea",
+      "expected": "6201144cfa69f3e1c01d65f68cc9299362e94f4c4dd3630cf353a6b00e17bbea",
+      "matches_release_binary": true
+    }
+  },
+  "effective_configuration": {
+    "near_mode": 1,
+    "near_policy": "120 shapes",
+    "io_buffer_bytes_each": 33554432,
+    "canonical_only_fast_path": false,
+    "direct_net_terminal_before_normalization": true,
+    "per_row_terminal_overrides": true,
+    "tail_padding_restores_original_count": true,
+    "comma_space_and_tab_fast_parse": true
+  },
+  "full_U1B_contains_training_subset": true,
+  "independent_blind_test": false,
+  "audit": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-REPAIR-N120-32-U1B-release.json",
+  "audit_sha256": "a40f8b2bbadebd237348971242cb61f2877960fc5333c6af66d8d1960fceb1dc",
+  "submission_readiness": "local_repairs_validated_platform_verification_pending",
+  "previous_record": {
+    "schema": "current-best-submission-v4",
+    "status": "old_and_fresh_U1B_validated_with_known_audit_failures",
+    "code": "TES-NET-ALL",
+    "recorded_at": "2026-11-06T19:16:52.276507+08:00",
+    "selection_basis": "Highest observed complete old U1B composite among unified-role candidates; new U timing reported separately.",
+    "selection_constraint": "Remove canonical-only fast paths; best observed among three complete-tested conforming candidates",
+    "package": {
+      "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-ALL-U1B.zip",
+      "bytes": 99276888,
+      "sha256": "b086f9ae764426ab2481e2034a72ea3c1d1ffbbcb451fd243334df47be5ed0ba"
+    },
+    "source": {
+      "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-ALL-U1B-source.tar.xz",
+      "bytes": 1400708,
+      "sha256": "069a9b3cbacfdb9aba40e22e2ff4339aac166e0d5b71f4910b14882b46c23093"
+    },
+    "report": {
+      "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-ALL-U1B-report.txt",
+      "bytes": 4155,
+      "sha256": "d11ef292c1ead25135f11a0ae34da97ad213cedc02842d0dffff15e17aaff543"
+    },
+    "accuracy": 99.41266654920823,
+    "average_cpu_seconds": 37.99508600000001,
+    "average_query_cpu_seconds": 35.076591828,
+    "project_formula_total": 99.21350752269993,
+    "conditional_total": 99.21350752269993,
+    "verified_repetitions": 1,
+    "local_two_runs_verified": false,
+    "local_five_runs_verified": false,
+    "formal_platform_five_runs_verified": false,
+    "consistency_assumption": 100,
+    "run_ids": [
+      "12bb5e424ab64af7811a54b87dd78e8b",
+      "b30b38c4df8540a6ae6b5641be2d75ec",
+      "d5e62d34a6c7404491cf3491734f54ad"
+    ],
+    "candidate_old_run_ids": [
+      "a2aa90a53f924574aa8f373836867e37",
+      "3d0f89afa0124873b4618504e6e8bf9f",
+      "12bb5e424ab64af7811a54b87dd78e8b"
+    ],
+    "output_sha256": "c0f8e91991c0dd0b7c9a775b164540336e61feb24b39f06a2cbec1eb30baefc8",
+    "accuracy_change": 0,
+    "peak_rss_bytes": 1963155456,
+    "sampled_max_threads": 1,
+    "fresh_performance": {
+      "cpu": 37.843718,
+      "query": 34.725017616,
+      "init": 3.10396144,
+      "wall": 451.191542422006,
+      "baseline_cpu": 45.658822,
+      "cpu_reduction_percent": 17.116306680010275,
+      "under_36_seconds": false,
+      "output_sha256": "3a66d03eca44a1ac322b694c0d631cf3a059b65919a9ae1230b0ae0ae9092426",
+      "accuracy_evaluated": false
+    },
+    "formula": "0.8*A + 20 - T/120",
+    "full_U1B_contains_training_subset": true,
+    "independent_blind_test": false,
+    "predictions_deleted": true,
+    "audit": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-ALL-U1B-release.json",
+    "audit_sha256": "94492db0378ffa6ec38871aa161b7410741ed38279ed9b8225d8a3dbed2433cd",
+    "previous_record": {
+      "schema": "current-best-submission-v3",
+      "status": "U1B_two_runs_validated",
+      "recorded_at": "2026-11-06T15:18:14.370495+08:00",
+      "code": "TES-T25-QFAR",
+      "selection_basis": "Two complete local U1B runs of a fixed ZIP, per user request; historical means are separate measurements. Timing difference is not a paired causal estimate.",
+      "package": {
+        "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-QFAR-U1B2.zip",
+        "sha256": "bfbd82364a71dc4402631c19bc83cfed4378cde5d3bfdf9a091177809ed90e1c",
+        "bytes": 99276104
+      },
+      "source": {
+        "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-QFAR-U1B2-source.tar.xz",
+        "sha256": "a5e7811866191e91e59e30a26d48a3224350913317e1f60af1a2a439ed3ae6e1",
+        "bytes": 1377228
+      },
+      "report": {
+        "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-QFAR-U1B2-report.txt",
+        "sha256": "078da4539964f975e404eea91b619972d7cf9817145937317caa53e2c691f39b",
+        "bytes": 2954
+      },
+      "accuracy": 99.41266654920823,
+      "average_cpu_seconds": 34.957902000000004,
+      "average_query_cpu_seconds": 32.1061930325,
+      "time_score": 98.05789433333334,
+      "project_formula_total": 99.23881738936659,
+      "conditional_total": 99.23881738936659,
+      "local_consistency_score": 100,
+      "verified_repetitions": 2,
+      "local_two_runs_verified": true,
+      "local_five_runs_verified": false,
+      "formal_platform_five_runs_verified": false,
+      "run_ids": [
+        "86921642a14f4d29b4c74ff8a1fc5c48",
+        "4db5605ee0634cabb54b3fd0889e5142"
+      ],
+      "output_sha256": "c0f8e91991c0dd0b7c9a775b164540336e61feb24b39f06a2cbec1eb30baefc8",
+      "output_bytes": 40133216689,
+      "peak_rss_bytes": 1954988032,
+      "sampled_max_threads": 1,
+      "audit": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-QFAR-U1B2-release.json",
+      "audit_sha256": "9dedd35f4da22ca4150098b584014284c0d2533c13ecc4c39e5e96283559c236",
+      "formula": "0.8*A + 20 - mean(T)/120",
+      "full_U1B_contains_training_subset": true,
+      "independent_blind_test": false,
+      "target_score": 99.25,
+      "target_met": false,
+      "release_context": "Time-first optimization, two complete U1B acceptance runs requested by user",
+      "previous_record": {
+        "schema": "current-best-submission-v3",
+        "status": "U1B_two_runs_validated",
+        "recorded_at": "2026-11-06T13:49:22.030978+08:00",
+        "code": "TES-T25-ARITH3",
+        "selection_basis": "Two complete local U1B runs of a fixed ZIP, per user request; prior published mean used five historical runs. Timing difference is not a paired causal estimate.",
+        "package": {
+          "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-ARITH3-U1B2.zip",
+          "sha256": "d5408c1c845a95fa8429c8b5e98d77d8aa5a4e7a0cb7a32ece231503f4ca3181",
+          "bytes": 99192668
+        },
+        "source": {
+          "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-ARITH3-U1B2-source.tar.xz",
+          "sha256": "0a4820817e461d118371a11bc86a13753b7ded19a66102f9a1de79bc67f0272d",
+          "bytes": 1294724
+        },
+        "report": {
+          "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-ARITH3-U1B2-report.txt",
+          "sha256": "1027a3d59a41b85c1ea8afe82aa3560e2a92433ef87df95f40a236c9ffe0134c",
+          "bytes": 2403
+        },
+        "accuracy": 99.40878019683122,
+        "average_cpu_seconds": 37.531383500000004,
+        "average_query_cpu_seconds": 34.6126122805,
+        "time_score": 97.9149231388889,
+        "project_formula_total": 99.21426262829831,
+        "conditional_total": 99.21426262829831,
+        "local_consistency_score": 100,
+        "verified_repetitions": 2,
+        "local_two_runs_verified": true,
+        "local_five_runs_verified": false,
+        "formal_platform_five_runs_verified": false,
+        "run_ids": [
+          "25bf65007b574e1d8a7fe709b04e3203",
+          "24608b425aad4b47a3d5a9b1b016f137"
+        ],
+        "output_sha256": "b9dc2826097f1ddb083bc6454150d48a7d83ea447f508b32cef059126cc4d377",
+        "output_bytes": 40133213529,
+        "peak_rss_bytes": 1843777536,
+        "sampled_max_threads": 1,
+        "audit": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-T25-ARITH3-U1B2-release.json",
+        "audit_sha256": "9715f45e5669e5fabcae65a8f44caed1a26541d35327a23fa52fef96a32c9405",
+        "formula": "0.8*A + 20 - mean(T)/120",
+        "full_U1B_contains_training_subset": true,
+        "independent_blind_test": false,
+        "target_score": 99.25,
+        "target_met": false,
+        "release_context": "Time-first optimization, two complete U1B acceptance runs requested by user",
+        "previous_record": {
+          "schema": "current-best-submission-v3",
+          "status": "U1B_five_runs_validated",
+          "recorded_at": "2026-11-06T12:08:34+08:00",
+          "code": "TES-D12-J4-Y42-LEAN128",
+          "selection_basis": "Complete local U1B, fixed ZIP, all five CPU times averaged",
+          "package": {
+            "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-D12-J4-Y42-LEAN128-U1B5.zip",
+            "bytes": 99192751,
+            "sha256": "eca2fbd3e460121b6b5c6254a168da3f17315f77a8afa21909c31a8eabf71194"
+          },
+          "source": {
+            "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-D12-J4-Y42-LEAN128-U1B5-source.tar.xz",
+            "bytes": 1417660,
+            "sha256": "cb0d49d292f19f0a1fabf525643b68f50bea6548b014d1116f07cab53f1c4961"
+          },
+          "report": {
+            "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-D12-J4-Y42-LEAN128-U1B5-report.txt",
+            "bytes": 6427,
+            "sha256": "d8829068ba5da013f4832b4f1f55b6b59d39389494eb1eeb1e6ef5a5cccbd885"
+          },
+          "accuracy": 99.40878019683122,
+          "average_cpu_seconds": 39.8019748,
+          "average_query_cpu_seconds": 36.800519971199996,
+          "time_score": 97.78877917777778,
+          "project_formula_total": 99.19534103413164,
+          "conditional_total": 99.19534103413164,
+          "local_consistency_score": 100,
+          "verified_repetitions": 5,
+          "local_five_runs_verified": true,
+          "formal_platform_five_runs_verified": false,
+          "run_ids": [
+            "16010bb1a74c47c6879608ed41f62ecf",
+            "aa8bb24f5a3b42ee9bf8c7a0b674fe7b",
+            "d1e71b8adc074a6bb1466d2901768bf4",
+            "34a33690b95d4f779a4a3a4df1e0edda",
+            "ec8e84c1a369420dafc2c997c64df34c"
+          ],
+          "output_sha256": "b9dc2826097f1ddb083bc6454150d48a7d83ea447f508b32cef059126cc4d377",
+          "output_bytes": 40133213529,
+          "peak_rss_bytes": 1844867072,
+          "sampled_max_threads": 1,
+          "average_estimator_wall_seconds": 408.38255499280206,
+          "average_job_wall_seconds": 458.10790016840036,
+          "audit": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-D12-J4-Y42-LEAN128-U1B5-release.json",
+          "audit_sha256": "f556462af6455d35ac15bad90ca4f5e7511e92427142faeae5f1f7aad2b40a77",
+          "formula": "0.80*A + 0.15*(100-mean(T)/18) + 0.05*100 = 0.8*A + 20 - mean(T)/120",
+          "full_U1B_contains_training_subset": true,
+          "independent_blind_test": false,
+          "target_score": 99.2,
+          "target_met": false,
+          "release_context": "User requested packaging the current five-run version",
+          "previous_record": {
+            "schema": "current-best-submission-v2",
+            "status": "U1B_two_runs_validated",
+            "recorded_at": "2026-11-06T09:10:26.218764+08:00",
+            "code": "TES-NEAR0",
+            "selection_basis": "U1B average conditional score; two complete runs as requested",
+            "package": {
+              "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NEAR0.zip",
+              "bytes": 99151601,
+              "sha256": "9be04cd62c2c1a4441274f26239e4b8befb58f45d1ab7e3cecbe4bb1e38f9a48"
+            },
+            "source": {
+              "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NEAR0-source.tar.xz",
+              "sha256": "db090b1fdda5c935504aa54d423e88f1c9773c0a4f67a982086e78aa69c5a736"
+            },
+            "accuracy": 99.39334682089414,
+            "average_cpu_seconds": 40.3314245,
+            "time_score": 97.75936530555556,
+            "conditional_total": 99.17858225254865,
+            "consistency_assumption": 100,
+            "verified_repetitions": 2,
+            "formal_platform_five_runs_verified": false,
+            "run_ids": [
+              "00b2707a225d4a8494e3bf59db3f0566",
+              "6995a28fb558478f9b421a93cb27b90b"
+            ],
+            "output_sha256": "9a351b6a3b15357e4f0d88bd099ef258f6635d4655167f79cfea549a933920ff",
+            "peak_rss_bytes": 1842323456,
+            "sampled_max_threads": 1,
+            "audit": "build/tes-nov6-study/NEAR0-release-audit.json",
+            "previous_record": {
+              "schema": "current-best-submission-v1",
+              "status": "frozen_user_stopped_testing",
+              "recorded_utc": "2026-11-05T03:17:16.3868898Z",
+              "code": "W",
+              "package": {
+                "path": "D:\\project\\RD_EDA_minimal\\dist\\candidates\\ring-l120-fit-winner-20261104.zip",
+                "bytes": 99981126,
+                "sha256": "539bef44635a246870a2f2abf0594d5f7ea30b4dfa4575203ae7427a8da71eb1",
+                "mtime_ticks": 639294002766513542
+              },
+              "original_baseline": {
+                "path": "D:\\project\\RD_EDA_minimal\\dist\\ring-corner12stream.zip",
+                "bytes": 99188542,
+                "sha256": "d3eb8cbc2e922d7e114227a7bdf5a50789294d830e3316b40954b51222de9fba",
+                "mtime_ticks": 639286298850905907
+              },
+              "candidate_directory_zip_count": 1,
+              "tests_running": false,
+              "automatic_resume": false,
+              "measured": {
+                "U100M": {
+                  "summary": "build/eval/l120-fit-winner-U100M/summary.json",
+                  "cpu_s": 10.194247,
+                  "accuracy": 99.37269764894044
+                },
+                "U500M": {
+                  "summary": "build/eval/l120-fit-winner-U500M/summary.json",
+                  "cpu_s": 32.666632,
+                  "accuracy": 99.37267181687682
+                },
+                "M100M": {
+                  "summary": "build/eval/l120-fit-winner-mechanism-full100m/summary.json",
+                  "cpu_s": 8.796683,
+                  "accuracy": 98.79422459833495
+                },
+                "C1B": {
+                  "summary": "build/eval/l120-fit-winner-coordinate-full1b/summary.json",
+                  "cpu_s": 44.440724,
+                  "accuracy": 98.5784914104174
+                }
+              },
+              "resource_evidence": {
+                "peak_rss_bytes": 1829527552,
+                "new_resource_tests_executed": false,
+                "zip_bytes": 99981126,
+                "zip_limit_bytes": 104857600,
+                "sampled_threads": 1
+              },
+              "local_estimated_1b_from_U500M": {
+                "composite_if_consistency_100": 98.99313778044312,
+                "cpu_s": 60.599960767,
+                "source": {
+                  "path": "D:\\project\\RD_EDA_minimal\\build\\campaign\\local-1b-estimates-20261105\\policy-and-W-estimates.json",
+                  "bytes": 4185,
+                  "sha256": "cf8f1991c295f8c026a2862ab1b477ea36eb99c3f56dfce32c99dd918982c666",
+                  "mtime_ticks": 639294434912329646
+                },
+                "time_score": 96.63333551294444
+              },
+              "original_baseline_U100M_comparison": {
+                "actual_cpu_after_s": 10.194247,
+                "evidence": "build/campaign/original-baseline-comparison-20261105.json",
+                "accuracy_before": 99.36272628804797,
+                "estimated_composite_if_consistency_100_after": 98.99624430031903,
+                "estimated_1b_time_score_after": 96.65390787444444,
+                "actual_cpu_before_s": 11.077667,
+                "accuracy_after": 99.37269764894044,
+                "estimated_composite_if_consistency_100_before": 98.94232396774672,
+                "clarification": "build/campaign/original-baseline-comparison-20261105.clarification.json",
+                "estimated_1b_time_score_before": 96.34761958205556
+              },
+              "selection_note": "Best among completed local candidates according to existing single-run observations. NOINIT has identical U100M output and CPU 10.907249 s versus W 10.194247 s; no promotion. Historical observations are not a controlled simultaneous A/B.",
+              "acceptance": "build/release/l120-fit-winner-campaign-final-v1/report.json",
+              "provenance": "build/release-provenance/l120-fit-winner/",
+              "retention_receipt": {
+                "path": "D:\\project\\RD_EDA_minimal\\build\\campaign\\single-best-zip-retention-final-completed-20261105.json",
+                "bytes": 10088,
+                "sha256": "3f8c59d94fe0807afb2fcc3046791c7f6f8d540600387568e52c266fb1a64455",
+                "mtime_ticks": 639294454363842764
+              },
+              "noinit_output_retention": "build/campaign/w-noinit-U100M-canonical-retention-completed-v1.json",
+              "limitations": [
+                "New uniform1B not fully evaluated; U500M is the completed comprehensive local acceptance.",
+                "Estimated time/composite scores are not platform results. Composite assumes consistency score 100, which single runs do not establish.",
+                "Original delivered binary full-C1B accuracy and time were not measured; the historical DIRECT C1B comparison is a conditional proxy.",
+                "Original goal is paused by user, not achieved; no further testing or automatic continuation."
+              ],
+              "metadata_precision_note": "Original U100M full-precision numbers copied from the retained baseline comparison report; rounded reported metrics are unchanged."
+            }
+          }
+        }
+      }
+    },
+    "submission_readiness": "not_cleared_direct_net_query_correctness_defect",
+    "requirements_audit": {
+      "recorded_at": "2026-11-06T19:52:29.461078+08:00",
+      "report": "docs\\submission-requirements-audit-20261106.txt",
+      "evidence": "build\\requirements-audit-20261106\\audit.json",
+      "runtime_fixes_applied": false,
+      "findings": [
+        "direct_net_over_normalization_in_runtime_and_reference",
+        "near_endpoint_correction_disabled",
+        "whitespace_and_batch_identity_overhead",
+        "limited_memory_margin",
+        "benchmark_resource_enforcement_and_unlabeled_field_verification_gaps",
+        "legacy_root_source_differs_from_release",
+        "nonblind_and_distribution_limited_U_validation"
+      ],
+      "benchmark_runs": 13
+    }
+  },
+  "acceptance": {
+    "path": "D:\\project\\RD_EDA_minimal\\dist\\platform-trial\\TES-NET-REPAIR-N120-32-U1B5-acceptance.json",
+    "sha256": "d46c169efd857e4d7c5ea30349154ba4a6876ddfe2b7d3c0c2cbf188b3d6c735"
+  }
+}

@@ -1,0 +1,36 @@
+build/
+runtime/estimate
+runtime/assets/
+/dist/*
+!/dist/current-best.json
+!/dist/CURRENT_BEST.md
+data/**/*.csv
+data/**/*.part
+__pycache__/
+*.pyc
+
+# Independent paper repository; maintained separately.
+/paper/
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets, receipts, independent manuscript and research scratch
+/data/
+/testbench/
+/tools/experiments/
+/releases/
+!/dist/platform-trial/
+/dist/platform-trial/*
+!/dist/platform-trial/TES-NET-REPAIR-N120-32-U1B.zip
+!/dist/platform-trial/TES-NET-REPAIR-N120-32-U1B-source.tar.xz
+!/dist/platform-trial/TES-NET-REPAIR-N120-32-U1B-report.txt
+!/dist/platform-trial/TES-NET-REPAIR-N120-32-U1B-release.json
+!/dist/platform-trial/TES-NET-REPAIR-N120-32-U1B5-acceptance.json

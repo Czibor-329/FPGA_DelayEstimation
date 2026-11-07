@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "candidate": "csv-fast",
+  "source_commit": "5ce1a044adf345de7a437d23dffac534e4bbf32f",
+  "run_dir": "build/pgo/csv-tail-01",
+  "manifest_sha256": "ab8f492493a12a5ee3e6c233d719f05a5da44ec18de712de3a67693510acb6a2",
+  "binary_sha256": "2b6cbfc98333e8a65a82b5b27bae9f192d1e20ee72324531f16abdf4e667ce2d",
+  "output_zip": "dist/candidates/ring-csv-fast-20261104.zip",
+  "provenance_dir": "build/release-provenance/csv-fast",
+  "extraction_dir": "build/release-smoke/csv-fast",
+  "protected_zips": [
+    "dist/candidates/ring-direct-20261104.zip",
+    "dist/candidates/ring-q64-pgo-20261104.zip"
+  ],
+  "build_policy": {
+    "kind": "unavailable",
+    "expected_sha256": "04f44401179d13d78058e9a564551477e3fd2e15a3759d15c1b47f7d8894a6f2",
+    "explanation": "All 62 compiled dependencies and the PGO builder exactly match source_commit. The noncompiled optimization-plan working-tree text recorded by this PGO run has not been located in committed history or a snapshot. Its hash, role summary, exact training-input identities and build logs remain archived in the original manifest. The full commit archive policy is historical commit text, not claimed to match this missing build-time policy."
+  },
+  "execution_status": "prepared_static_only",
+  "platform_time_score": null
+}
